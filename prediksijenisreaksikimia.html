@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediksi Reaksi Kimia</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 40px; background-color: #f0f4f8; color: #2d3436; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #0984e3; margin-bottom: 30px; border-bottom: 3px solid #74b9ff; padding-bottom: 10px; }
+        
+        .identity-section { display: flex; gap: 20px; margin-bottom: 30px; background: #dfe6e9; padding: 20px; border-radius: 10px; }
+        .identity-section div { flex: 1; }
+        
+        label { display: block; font-weight: bold; margin-bottom: 10px; margin-top: 15px; color: #2d3436; }
+        input[type="text"], textarea { width: 100%; padding: 12px; border: 1px solid #b2bec3; border-radius: 8px; box-sizing: border-box; font-size: 15px; }
+        textarea { height: 100px; resize: vertical; transition: 0.3s; }
+        textarea:focus { border-color: #0984e3; outline: none; background-color: #f1f9ff; }
+
+        .question-box { margin-bottom: 25px; padding: 15px; border-left: 4px solid #0984e3; background: #fafafa; }
+        
+        .btn-submit { width: 100%; padding: 18px; background-color: #00b894; color: white; border: none; border-radius: 10px; font-size: 18px; font-weight: bold; cursor: pointer; transition: 0.3s; margin-top: 20px; }
+        .btn-submit:hover { background-color: #009475; transform: translateY(-2px); }
+        .footer { text-align: center; margin-top: 25px; font-size: 0.85em; color: #636e72; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>🧪 Prediksi Fenomena Kimia</h2>
+
+    <form action="https://formspree.io/f/xkoybywl" method="POST">
+        
+        <!-- Identitas Siswa -->
+        <div class="identity-section">
+            <div>
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="Nama_Siswa" placeholder="Ketik nama Anda..." required>
+            </div>
+            <div>
+                <label for="kelas">Kelas:</label>
+                <input type="text" id="kelas" name="Kelas" placeholder="Contoh: X-MIPA 2" required>
+            </div>
+        </div>
+
+        <!-- Daftar Pertanyaan Terbuka -->
+        <div class="question-box">
+            <label>1. Menurutmu, apa yang akan terjadi ketika lilin dibakar terus-menerus?</label>
+            <textarea name="Q1_Lilin_Dibakar" placeholder="Tulis pendapatmu di sini..." required></textarea>
+        </div>
+
+        <div class="question-box">
+            <label>2. Menurutmu, apa yang terjadi saat logam magnesium dibakar pada kembang api?</label>
+            <textarea name="Q2_Magnesium_Kembang_Api" placeholder="Tulis pendapatmu di sini..." required></textarea>
+        </div>
+
+        <div class="question-box">
+            <label>3. Menurutmu, mengapa adonan bolu dapat mengembang saat dipanggang?</label>
+            <textarea name="Q3_Adonan_Bolu" placeholder="Tulis pendapatmu di sini..." required></textarea>
+        </div>
+
+        <div class="question-box">
+            <label>4. Menurutmu, bagaimana kondisi air keruh setelah ditambahkan tawas?</label>
+            <textarea name="Q4_Air_Keruh_Tawas" placeholder="Tulis pendapatmu di sini..." required></textarea>
+        </div>
+
+        <div class="question-box">
+            <label>5. Menurutmu, apa yang akan terjadi ketika aluminium bereaksi dengan larutan asam klorida (HCl)?</label>
+            <textarea name="Q5_Aluminium_HCl" placeholder="Tulis pendapatmu di sini..." required></textarea>
+        </div>
+
+        <div class="question-box">
+            <label>6. Menurutmu, apa yang terjadi ketika obat maag bereaksi dengan asam lambung?</label>
+            <textarea name="Q6_Obat_Maag_Asam_Lambung" placeholder="Tulis pendapatmu di sini..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Kirim Jawaban ke Guru</button>
+    </form>
+
+    <div class="footer">
+        Pastikan semua pertanyaan telah dijawab sebelum menekan tombol kirim.
+    </div>
+</div>
+
+</body>
+</html>
